@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header>
+            <h1>TaskFlow</h1>
+            <p>Manage your tasks smartly</p>
+        </header>
+
+        <section class="task-form">
+
+            <h2>Add New Task</h2>
+
+            <input type="text" id="taskTitle"
+                   placeholder="Enter task title">
+
+            <textarea id="taskDescription"
+                      placeholder="Enter task description"></textarea>
+
+            <input type="date" id="taskDate">
+
+            <button id="addTaskBtn">Add Task</button>
+
+        </section>
+
+        <section class="task-list">
+
+            <h2>My Tasks</h2>
+
+            <div id="tasksContainer">
+                <p class="empty-message">
+                    No tasks added yet!
+                </p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
